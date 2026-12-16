@@ -85,7 +85,13 @@ export default function Home() {
             hoverClassName="hover:text-[#5bbfb5] hover:decoration-[#5bbfb5]/40"
           >
             Orbimon
-          </CompanyLink>, observability for Starlink.
+          </CompanyLink>, observability for Starlink, and{" "}
+          <CompanyLink
+            href="https://modovalle.app/"
+            hoverClassName="hover:text-[#5bbfb5] hover:decoration-[#5bbfb5]/40"
+          >
+            Modo Valle
+          </CompanyLink>, free open data on Spain&apos;s electricity retailers and tariffs.
         </p>
         <div className="w-full max-w-md text-left md:text-center">
           <Link
