@@ -1,7 +1,7 @@
 ---
-title: "Why Modo Valle"
+title: "I went through all 546 Spanish electricity retailers so you don't have to"
 date: "2026-12-18"
-description: "Why I'm building Modo Valle, free open data on Spain's electricity retailers and tariffs."
+description: "Switching electricity tariffs in Spain is a mess of hidden PDFs, mixed units, and lead forms. So I built Modo Valle, free open data and an MCP server for household tariffs."
 ---
 
 Lately I've been really into home energy. Between solar panels, a home battery, an electric car, and Home Assistant automations shifting consumption to off-peak hours (horas valle), you start paying close attention to every kilowatt-hour.
