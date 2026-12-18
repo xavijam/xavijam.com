@@ -88,7 +88,7 @@ export default function Home() {
           </CompanyLink>, observability for Starlink, and{" "}
           <CompanyLink
             href="https://modovalle.app/"
-            hoverClassName="hover:text-[#5bbfb5] hover:decoration-[#5bbfb5]/40"
+            hoverClassName="hover:text-[#000000] hover:decoration-[#000000]/40"
           >
             Modo Valle
           </CompanyLink>, free open data on Spain&apos;s electricity retailers and tariffs.
